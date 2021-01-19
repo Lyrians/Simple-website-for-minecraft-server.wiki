@@ -41,3 +41,12 @@ you are required to write `https://`
 | $twitter | Url from twitter profile | url string |
 | $youtube | Url from youtube channel| url string |
 | $instagram | Url from instagram profile | url string |
+
+### config.server.php
+This file contains your server data. Like ip, port, etc. This data is important because it controls the apis with which the website works as the connected players
+
+| Variables | Description | Value |
+| --------- |:-----------:| -----:|
+| $server_ip | Your numeric o alphanumeric server ip | string |
+| $server_port | Your server port | int |
+| $server_version | Your server version | string |
