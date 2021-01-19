@@ -2,6 +2,8 @@
 
 ## Simple web page for Minecraft server
 
+![](https://i.ibb.co/BgwF0xL/image-1.png)
+
 This website is completely configurable.
 You can configure:
 
